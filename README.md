@@ -26,6 +26,6 @@ Nakon izračuna, aplikacija će ispisati:
 - cijenu po kilometru
 - izračunati multiplikator
 - procijenjenu cijenu vožnje
-- 
+  
 Opcionalno je moguće prikazati i grafičke prikaze neizrazitih skupova i rezultata.
 
