@@ -10,13 +10,12 @@ Za pokretanje aplikacije potrebno je imati instaliran paketni upravitelj pip
 Aplikacija koristi sljedeće Python biblioteke:
 - numpy
 - scikit-fuzzy
-- matplotlib
 
 Biblioteke se mogu instalirati pomoću naredbi:
-pip install numpy scikit-fuzzy matplotlib
+pip install numpy scikit-fuzzy 
 
 Ako naredba pip nije prepoznata, može se koristiti:
-python -m pip install numpy scikit-fuzzy matplotlib
+python -m pip install numpy scikit-fuzzy
 
 ## Pokretanje aplikacije
 U terminalu/Command Promptu pozicionirajte se u direktorij s datotekom main.py te pokrenite aplikaciju naredbom python main.py.
